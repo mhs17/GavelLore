@@ -1,10 +1,10 @@
 # 落锤前线 · 六国美术设定集
 
-[世界观序章](../README.md)　／　[士兵](soldiers/README.md) · [奇迹武器](weapons/README.md) · [模型习作](studies/README.md) · [早期方案](archive/README.md)
+[世界观目录](../README.md)　／　[士兵](soldiers/README.md) · [奇迹武器](weapons/README.md) · [模型习作](studies/README.md) · [早期方案](archive/README.md)
 
 从一名士兵和一件奇迹武器，认识一个国家。两张图并列展示各国的美术风格，士兵随身携带的武器可能另有型号。
 
-点图查看原尺寸 PNG。原画沿用绘制时的编号，按国家名称即可与世界观章节对应。
+按国家查找[故事、士兵与武器](../README.md)。点图查看原尺寸 PNG。原画沿用绘制时的编号，按国家名称即可与世界观章节对应。
 
 [苏联](#苏联)　·　[德国](#德国)　·　[英国](#英国)　·　[美国](#美国)　·　[意大利](#意大利)　·　[法国](#法国)
 

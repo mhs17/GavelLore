@@ -1,6 +1,6 @@
 # 落锤前线 · 模型习作
 
-[六国对照](../README.md)　／　[士兵](../soldiers/README.md) · [奇迹武器](../weapons/README.md) · [早期方案](../archive/README.md)
+[世界观目录](../../README.md) · [六国对照](../README.md)　／　[士兵](../soldiers/README.md) · [奇迹武器](../weapons/README.md) · [早期方案](../archive/README.md)
 
 三张「丧钟 44」模型图和一张独立仪表习作，均为 Blender 离线渲染。 点图查看原尺寸 PNG。
 

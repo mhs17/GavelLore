@@ -1,6 +1,6 @@
 # 落锤前线 · 早期方案
 
-[六国对照](../README.md)　／　[士兵](../soldiers/README.md) · [奇迹武器](../weapons/README.md) · [模型习作](../studies/README.md)
+[世界观目录](../../README.md) · [六国对照](../README.md)　／　[士兵](../soldiers/README.md) · [奇迹武器](../weapons/README.md) · [模型习作](../studies/README.md)
 
 这两幅画记录了六国世界观成形前的风格探索。现行的英国和美国设定见[夜海引灯人](../README.md#英国)与[罗斯威尔试验兵](../README.md#美国)。 点图查看原尺寸 PNG。
 

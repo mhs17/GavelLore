@@ -1,8 +1,19 @@
 # 落锤前线 · 1947
 
-**空想二战世界观设定集**　｜　[德国](#德国) · [苏联](#苏联) · [英国](#英国) · [美国](#美国) · [意大利](#意大利) · [法国](#法国)
+**空想二战世界观设定集**　[从序章读起](#prologue) · [六国美术对照](art/README.md) · [模型习作](art/studies/README.md) · [早期方案](art/archive/README.md)
 
-**美术设定集**　｜　[六国对照](art/README.md) · [士兵](art/soldiers/README.md) · [奇迹武器](art/weapons/README.md) · [模型习作](art/studies/README.md) · [早期方案](art/archive/README.md)
+| [国家与故事](#prologue) | [士兵](art/soldiers/README.md) | [奇迹武器](art/weapons/README.md) |
+|---|---|---|
+| [德国](#德国) | [不死掷弹兵](art/soldiers/README.md#德国) | [安魂曲](art/weapons/README.md#德国) |
+| [苏联](#苏联) | [磁暴突击兵](art/soldiers/README.md#苏联) | [丧钟 44](art/weapons/README.md#苏联) |
+| [英国](#英国) | [夜海引灯人](art/soldiers/README.md#英国) | [守灯人 Mk III](art/weapons/README.md#英国) |
+| [美国](#美国) | [罗斯威尔试验兵](art/soldiers/README.md#美国) | [罗斯威尔 47](art/weapons/README.md#美国) |
+| [意大利](#意大利) | [圣痕射手](art/soldiers/README.md#意大利) | [圣痕](art/weapons/README.md#意大利) |
+| [法国](#法国) | [越时通信兵](art/soldiers/README.md#法国) | [第十三时](art/weapons/README.md#法国) |
+
+---
+
+<a id="prologue"></a>
 
 > 1918 年 11 月 11 日，上午 11 时，西线停火。
 >
