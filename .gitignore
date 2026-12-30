@@ -1,0 +1,13 @@
+# 设定集只收已定稿的原图、阅读预览和文稿。
+# 同一主题沿用已有分支，按提交留版本。交稿清理临时导出，保留原图和预览。
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.bak
+*~
+*.autosave
+*.blend[0-9]*
+/drafts/
+/cache/
+/exports-tmp/
