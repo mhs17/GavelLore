@@ -22,7 +22,7 @@
 | :---: | :---: |
 | [![德国不死掷弹兵](soldiers/preview/de-undead-grenadier.webp)](soldiers/de-undead-grenadier.png) | [![德国安魂曲](weapons/preview/de-requiem.webp)](weapons/de-requiem.png) |
 
-[读德国的故事](../README.md#德国)
+[读德国的故事](../README.md#德国) · [德国分局](../nations/DE/README.md) · [德国军表](../nations/DE/roster.md)
 
 ## 英国
 
