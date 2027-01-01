@@ -54,7 +54,7 @@
 | :---: | :---: |
 | [![法国越时通信兵](soldiers/preview/fr-time-signaller.webp)](soldiers/fr-time-signaller.png) | [![法国第十三时](weapons/preview/fr-thirteenth-hour.webp)](weapons/fr-thirteenth-hour.png) |
 
-[读法国的故事](../README.md#法国)
+[读法国的故事](../README.md#法国) · [法国分局](../nations/FR/README.md) · [法国军表](../nations/FR/roster.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # 世界观工坊｜设定与审稿方法
 
-[世界观总集](../README.md) · [德国分局](../nations/DE/README.md) · [德国军表](../nations/DE/roster.md) · [苏联分局](../nations/SU/README.md) · [苏联军表](../nations/SU/roster.md) · [物理核算](../nations/SU/physics.md)
+[世界观总集](../README.md) · [德国分局](../nations/DE/README.md) · [德国军表](../nations/DE/roster.md) · [苏联分局](../nations/SU/README.md) · [苏联军表](../nations/SU/roster.md) · [物理核算](../nations/SU/physics.md) · [法国分局](../nations/FR/README.md) · [法国军表](../nations/FR/roster.md) · [钟片与预算](../nations/FR/time.md)
 
 > 允许一个世界拥有奇迹。写到第三十年，先看看一个在这里长大的孩子已经知道了什么。
 
